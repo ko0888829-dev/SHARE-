@@ -7,7 +7,7 @@ from telegram.ext import ApplicationBuilder, ContextTypes, MessageHandler, Comma
 TOKEN = '8636855916:AAFWW_N3R0GuPKyZWGSlHRL2u9Em_UUf3NA'
 
 # မူလရှိပြီးသား Group ID များ
-GROUP_IDS = {-1003781448715, -1003759086885, -1003989133641, -1003795305870}
+GROUP_IDS = {-1003781448715, -1003759086885, -1003989133641, -1003795305870, -1003052263755}
 
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
 
