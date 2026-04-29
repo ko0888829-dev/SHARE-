@@ -12,7 +12,8 @@ GROUP_IDS = {
     -1003759086885, 
     -1003989133641, 
     -1003052263755,
-    -1003726195194
+    -1003726195194,
+    -1003795305870
 }
 
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
